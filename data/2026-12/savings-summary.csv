@@ -1,0 +1,3 @@
+bedrooms,airbnb_sample_size,airbnb_monthly_median_usd,direct_temp_furnished_sample_size,direct_temp_furnished_monthly_median_usd,savings_vs_direct_temp_furnished_usd,savings_vs_direct_temp_furnished_pct,direct_long_furnished_sample_size,direct_long_furnished_monthly_median_usd,savings_vs_direct_long_furnished_usd,savings_vs_direct_long_furnished_pct,direct_long_unfurnished_sample_size,direct_long_unfurnished_monthly_median_usd,savings_vs_direct_long_unfurnished_usd,savings_vs_direct_long_unfurnished_pct
+1,12849,1369.0,2584,1107.0,262.0,19.0,2297,993.0,376.0,27.0,10726,673.0,696.0,51.0
+2,3010,2167.0,1247,1687.0,480.0,22.0,1289,1558.0,609.0,28.0,6486,1011.0,1156.0,53.0
