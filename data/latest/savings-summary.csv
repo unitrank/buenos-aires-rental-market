@@ -1,3 +1,3 @@
 bedrooms,airbnb_n,airbnb_median,temp_furn_n,temp_furn_median,savings_vs_temp_furn,pct_savings_temp,long_furn_n,long_furn_median,savings_vs_long_furn,pct_savings_long,long_unfurn_n,long_unfurn_median,savings_vs_long_unfurn,pct_savings_unfurn
-1,11335,1357.00,2585,1106.00,251.00,18.00,2297,990.00,367.00,27.00,10733,670.00,687.00,51.00
-2,2578,2204.00,1247,1687.00,517.00,23.00,1288,1557.00,647.00,29.00,6492,1007.00,1197.00,54.00
+1,11334,1359.00,2584,1104.00,255.00,19.00,2297,989.00,370.00,27.00,10731,665.00,694.00,51.00
+2,2579,2199.00,1247,1687.00,512.00,23.00,1288,1551.00,648.00,29.00,6493,1000.00,1199.00,55.00

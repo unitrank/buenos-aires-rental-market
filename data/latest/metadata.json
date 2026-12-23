@@ -10,7 +10,7 @@
   "wikidata": "https://www.wikidata.org/wiki/Q138792840",
   "contact": "hello@unitrank.com",
   "citeAs": "Unitrank (December 2026). Buenos Aires rental market data. Retrieved from https://unitrank.com/en/data. Licensed CC BY 4.0.",
-  "generatedAt": "2026-12-22T05:00:47.904255+00:00",
+  "generatedAt": "2026-12-23T05:01:59.423226+00:00",
   "updateCadence": "daily",
   "temporalCoverage": "2026-12",
   "methodologyVersion": "64dbaeb7606f",
@@ -24,7 +24,7 @@
   ],
   "currency": "USD",
   "counts": {
-    "rankedListings": 54906,
+    "rankedListings": 54882,
     "barriosCovered": 23
   },
   "methodologyNotes": {
