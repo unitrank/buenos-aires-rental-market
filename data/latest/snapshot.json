@@ -3,16 +3,16 @@
   "source": "Unitrank All-in Cost Index (UACI)",
   "license": "CC BY 4.0",
   "methodology": "https://unitrank.com/methodology/all-in-cost-index",
-  "generated_at": "2026-12-28T05:01:23.888836+00:00",
+  "generated_at": "2026-12-29T05:01:23.848567+00:00",
   "cohorts": [
     {
       "barrio": "Almagro",
       "bedrooms": 0,
       "channel": "all",
       "furnished": "all",
-      "n": 724,
-      "p25": 564.68,
-      "p50": 679.84,
+      "n": 714,
+      "p25": 564.39,
+      "p50": 678.83,
       "p75": 1041.0
     },
     {
@@ -20,20 +20,20 @@
       "bedrooms": 0,
       "channel": "platform",
       "furnished": "all",
-      "n": 197,
-      "p25": 1046.5,
-      "p50": 1308.5,
-      "p75": 1617.75
+      "n": 195,
+      "p25": 1059.0,
+      "p50": 1306.0,
+      "p75": 1614.5
     },
     {
       "barrio": "Almagro",
       "bedrooms": 0,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 197,
-      "p25": 1046.5,
-      "p50": 1308.5,
-      "p75": 1617.75
+      "n": 195,
+      "p25": 1059.0,
+      "p50": 1306.0,
+      "p75": 1614.5
     },
     {
       "barrio": "Almagro",
@@ -70,30 +70,30 @@
       "bedrooms": 1,
       "channel": "all",
       "furnished": "all",
-      "n": 1171,
-      "p25": 631.5,
-      "p50": 868.0,
-      "p75": 1232.0
+      "n": 1135,
+      "p25": 640.18,
+      "p50": 881.29,
+      "p75": 1236.75
     },
     {
       "barrio": "Almagro",
       "bedrooms": 1,
       "channel": "platform",
       "furnished": "all",
-      "n": 542,
-      "p25": 946.0,
-      "p50": 1198.0,
-      "p75": 1562.0
+      "n": 507,
+      "p25": 1006.5,
+      "p50": 1227.0,
+      "p75": 1593.0
     },
     {
       "barrio": "Almagro",
       "bedrooms": 1,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 541,
-      "p25": 950.5,
-      "p50": 1200.0,
-      "p75": 1568.0
+      "n": 505,
+      "p25": 1011.0,
+      "p50": 1231.0,
+      "p75": 1593.0
     },
     {
       "barrio": "Almagro",
@@ -130,30 +130,30 @@
       "bedrooms": 2,
       "channel": "all",
       "furnished": "all",
-      "n": 364,
-      "p25": 836.32,
-      "p50": 1112.03,
-      "p75": 1413.0
+      "n": 361,
+      "p25": 832.95,
+      "p50": 1109.58,
+      "p75": 1410.33
     },
     {
       "barrio": "Almagro",
       "bedrooms": 2,
       "channel": "platform",
       "furnished": "all",
-      "n": 90,
-      "p25": 1311.0,
-      "p50": 1647.0,
-      "p75": 2460.25
+      "n": 86,
+      "p25": 1320.0,
+      "p50": 1643.0,
+      "p75": 2408.0
     },
     {
       "barrio": "Almagro",
       "bedrooms": 2,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 90,
-      "p25": 1311.0,
-      "p50": 1647.0,
-      "p75": 2460.25
+      "n": 86,
+      "p25": 1320.0,
+      "p50": 1643.0,
+      "p75": 2408.0
     },
     {
       "barrio": "Almagro",
@@ -190,10 +190,10 @@
       "bedrooms": 3,
       "channel": "all",
       "furnished": "all",
-      "n": 74,
-      "p25": 1115.97,
-      "p50": 1363.38,
-      "p75": 1684.56
+      "n": 75,
+      "p25": 1117.71,
+      "p50": 1366.69,
+      "p75": 1719.9
     },
     {
       "barrio": "Almagro",
@@ -220,10 +220,10 @@
       "bedrooms": 4,
       "channel": "all",
       "furnished": "all",
-      "n": 26,
-      "p25": 2189.0,
+      "n": 25,
+      "p25": 2186.0,
       "p50": 4370.18,
-      "p75": 5622.0
+      "p75": 5313.0
     },
     {
       "barrio": "Almagro",
@@ -240,30 +240,30 @@
       "bedrooms": 0,
       "channel": "all",
       "furnished": "all",
-      "n": 598,
-      "p25": 496.17,
-      "p50": 620.87,
-      "p75": 939.0
+      "n": 588,
+      "p25": 495.31,
+      "p50": 616.98,
+      "p75": 924.92
     },
     {
       "barrio": "Balvanera",
       "bedrooms": 0,
       "channel": "platform",
       "furnished": "all",
-      "n": 161,
-      "p25": 938.5,
-      "p50": 1227.0,
-      "p75": 1508.0
+      "n": 155,
+      "p25": 937.5,
+      "p50": 1199.5,
+      "p75": 1487.25
     },
     {
       "barrio": "Balvanera",
       "bedrooms": 0,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 162,
-      "p25": 938.0,
-      "p50": 1227.0,
-      "p75": 1529.0
+      "n": 153,
+      "p25": 936.5,
+      "p50": 1199.5,
+      "p75": 1503.75
     },
     {
       "barrio": "Balvanera",
@@ -300,30 +300,30 @@
       "bedrooms": 1,
       "channel": "all",
       "furnished": "all",
-      "n": 1010,
-      "p25": 599.31,
-      "p50": 840.97,
-      "p75": 1199.34
+      "n": 955,
+      "p25": 599.68,
+      "p50": 839.25,
+      "p75": 1210.1
     },
     {
       "barrio": "Balvanera",
       "bedrooms": 1,
       "channel": "platform",
       "furnished": "all",
-      "n": 567,
-      "p25": 817.0,
-      "p50": 1104.5,
-      "p75": 1465.75
+      "n": 512,
+      "p25": 839.0,
+      "p50": 1115.0,
+      "p75": 1493.5
     },
     {
       "barrio": "Balvanera",
       "bedrooms": 1,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 566,
-      "p25": 818.5,
-      "p50": 1105.0,
-      "p75": 1467.5
+      "n": 511,
+      "p25": 842.5,
+      "p50": 1115.0,
+      "p75": 1498.75
     },
     {
       "barrio": "Balvanera",
@@ -360,30 +360,30 @@
       "bedrooms": 2,
       "channel": "all",
       "furnished": "all",
-      "n": 331,
-      "p25": 800.81,
+      "n": 330,
+      "p25": 800.0,
       "p50": 1066.93,
-      "p75": 1563.2
+      "p75": 1571.07
     },
     {
       "barrio": "Balvanera",
       "bedrooms": 2,
       "channel": "platform",
       "furnished": "all",
-      "n": 95,
-      "p25": 1364.5,
-      "p50": 1705.5,
-      "p75": 2395.0
+      "n": 94,
+      "p25": 1361.75,
+      "p50": 1716.0,
+      "p75": 2334.25
     },
     {
       "barrio": "Balvanera",
       "bedrooms": 2,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 95,
-      "p25": 1364.5,
-      "p50": 1705.5,
-      "p75": 2395.0
+      "n": 94,
+      "p25": 1361.75,
+      "p50": 1716.0,
+      "p75": 2334.25
     },
     {
       "barrio": "Balvanera",
@@ -420,30 +420,30 @@
       "bedrooms": 3,
       "channel": "all",
       "furnished": "all",
-      "n": 78,
-      "p25": 1060.35,
-      "p50": 1388.59,
-      "p75": 2142.2
+      "n": 75,
+      "p25": 1055.03,
+      "p50": 1377.67,
+      "p75": 2042.25
     },
     {
       "barrio": "Balvanera",
       "bedrooms": 3,
       "channel": "platform",
       "furnished": "all",
-      "n": 26,
-      "p25": 2028.0,
-      "p50": 2642.0,
-      "p75": 3708.0
+      "n": 24,
+      "p25": 1973.89,
+      "p50": 2657.5,
+      "p75": 3735.75
     },
     {
       "barrio": "Balvanera",
       "bedrooms": 3,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 26,
-      "p25": 2028.0,
-      "p50": 2642.0,
-      "p75": 3708.0
+      "n": 24,
+      "p25": 1973.89,
+      "p50": 2657.5,
+      "p75": 3735.75
     },
     {
       "barrio": "Balvanera",
@@ -473,7 +473,7 @@
       "n": 32,
       "p25": 1621.4,
       "p50": 2628.16,
-      "p75": 4886.31
+      "p75": 4891.56
     },
     {
       "barrio": "Balvanera",
@@ -490,30 +490,30 @@
       "bedrooms": 0,
       "channel": "all",
       "furnished": "all",
-      "n": 862,
-      "p25": 658.0,
-      "p50": 867.83,
-      "p75": 1293.33
+      "n": 857,
+      "p25": 656.43,
+      "p50": 863.33,
+      "p75": 1288.0
     },
     {
       "barrio": "Belgrano",
       "bedrooms": 0,
       "channel": "platform",
       "furnished": "all",
-      "n": 256,
-      "p25": 1209.5,
-      "p50": 1442.5,
-      "p75": 1920.75
+      "n": 246,
+      "p25": 1212.75,
+      "p50": 1438.0,
+      "p75": 1908.0
     },
     {
       "barrio": "Belgrano",
       "bedrooms": 0,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 256,
-      "p25": 1209.5,
-      "p50": 1442.5,
-      "p75": 1920.75
+      "n": 246,
+      "p25": 1212.75,
+      "p50": 1438.0,
+      "p75": 1908.0
     },
     {
       "barrio": "Belgrano",
@@ -550,30 +550,30 @@
       "bedrooms": 1,
       "channel": "all",
       "furnished": "all",
-      "n": 1489,
-      "p25": 797.07,
-      "p50": 1111.0,
-      "p75": 1558.23
+      "n": 1461,
+      "p25": 799.73,
+      "p50": 1110.0,
+      "p75": 1554.0
     },
     {
       "barrio": "Belgrano",
       "bedrooms": 1,
       "channel": "platform",
       "furnished": "all",
-      "n": 589,
-      "p25": 1226.75,
-      "p50": 1561.0,
-      "p75": 2063.0
+      "n": 562,
+      "p25": 1234.75,
+      "p50": 1574.5,
+      "p75": 2081.75
     },
     {
       "barrio": "Belgrano",
       "bedrooms": 1,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 589,
-      "p25": 1226.75,
-      "p50": 1561.0,
-      "p75": 2063.0
+      "n": 562,
+      "p25": 1234.75,
+      "p50": 1574.5,
+      "p75": 2081.75
     },
     {
       "barrio": "Belgrano",
@@ -610,30 +610,30 @@
       "bedrooms": 2,
       "channel": "all",
       "furnished": "all",
-      "n": 658,
-      "p25": 1122.57,
-      "p50": 1520.74,
-      "p75": 2220.21
+      "n": 646,
+      "p25": 1118.99,
+      "p50": 1508.0,
+      "p75": 2218.0
     },
     {
       "barrio": "Belgrano",
       "bedrooms": 2,
       "channel": "platform",
       "furnished": "all",
-      "n": 151,
-      "p25": 1715.75,
-      "p50": 2405.5,
-      "p75": 3444.25
+      "n": 137,
+      "p25": 1719.0,
+      "p50": 2398.0,
+      "p75": 3411.0
     },
     {
       "barrio": "Belgrano",
       "bedrooms": 2,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 151,
-      "p25": 1715.75,
-      "p50": 2405.5,
-      "p75": 3444.25
+      "n": 137,
+      "p25": 1719.0,
+      "p50": 2398.0,
+      "p75": 3411.0
     },
     {
       "barrio": "Belgrano",
@@ -670,30 +670,30 @@
       "bedrooms": 3,
       "channel": "all",
       "furnished": "all",
-      "n": 353,
-      "p25": 1725.96,
-      "p50": 2794.0,
-      "p75": 4505.8
+      "n": 351,
+      "p25": 1727.53,
+      "p50": 2826.22,
+      "p75": 4524.3
     },
     {
       "barrio": "Belgrano",
       "bedrooms": 3,
       "channel": "platform",
       "furnished": "all",
-      "n": 44,
-      "p25": 2322.0,
-      "p50": 3259.0,
-      "p75": 5164.0
+      "n": 42,
+      "p25": 2331.0,
+      "p50": 3506.0,
+      "p75": 5189.0
     },
     {
       "barrio": "Belgrano",
       "bedrooms": 3,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 44,
-      "p25": 2322.0,
-      "p50": 3259.0,
-      "p75": 5164.0
+      "n": 42,
+      "p25": 2331.0,
+      "p50": 3506.0,
+      "p75": 5189.0
     },
     {
       "barrio": "Belgrano",
@@ -1040,8 +1040,8 @@
       "bedrooms": 0,
       "channel": "all",
       "furnished": "all",
-      "n": 539,
-      "p25": 517.41,
+      "n": 541,
+      "p25": 517.57,
       "p50": 610.33,
       "p75": 741.16
     },
@@ -1052,8 +1052,8 @@
       "furnished": "all",
       "n": 67,
       "p25": 903.0,
-      "p50": 1133.0,
-      "p75": 1461.0
+      "p50": 1136.0,
+      "p75": 1455.5
     },
     {
       "barrio": "Caballito",
@@ -1062,8 +1062,8 @@
       "furnished": "furnished",
       "n": 67,
       "p25": 903.0,
-      "p50": 1133.0,
-      "p75": 1461.0
+      "p50": 1136.0,
+      "p75": 1455.5
     },
     {
       "barrio": "Caballito",
@@ -1100,30 +1100,30 @@
       "bedrooms": 1,
       "channel": "all",
       "furnished": "all",
-      "n": 965,
-      "p25": 601.01,
-      "p50": 732.99,
-      "p75": 950.26
+      "n": 955,
+      "p25": 600.62,
+      "p50": 731.33,
+      "p75": 942.82
     },
     {
       "barrio": "Caballito",
       "bedrooms": 1,
       "channel": "platform",
       "furnished": "all",
-      "n": 231,
-      "p25": 908.0,
+      "n": 218,
+      "p25": 915.0,
       "p50": 1201.0,
-      "p75": 1575.0
+      "p75": 1587.5
     },
     {
       "barrio": "Caballito",
       "bedrooms": 1,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 231,
-      "p25": 908.0,
+      "n": 218,
+      "p25": 915.0,
       "p50": 1201.0,
-      "p75": 1575.0
+      "p75": 1587.5
     },
     {
       "barrio": "Caballito",
@@ -1160,30 +1160,30 @@
       "bedrooms": 2,
       "channel": "all",
       "furnished": "all",
-      "n": 455,
-      "p25": 820.52,
+      "n": 454,
+      "p25": 820.45,
       "p50": 990.72,
-      "p75": 1331.67
+      "p75": 1330.89
     },
     {
       "barrio": "Caballito",
       "bedrooms": 2,
       "channel": "platform",
       "furnished": "all",
-      "n": 41,
-      "p25": 1407.0,
-      "p50": 1808.0,
-      "p75": 2396.5
+      "n": 39,
+      "p25": 1496.25,
+      "p50": 1819.5,
+      "p75": 2467.0
     },
     {
       "barrio": "Caballito",
       "bedrooms": 2,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 41,
-      "p25": 1407.0,
-      "p50": 1808.0,
-      "p75": 2396.5
+      "n": 39,
+      "p25": 1496.25,
+      "p50": 1819.5,
+      "p75": 2467.0
     },
     {
       "barrio": "Caballito",
@@ -1220,10 +1220,10 @@
       "bedrooms": 3,
       "channel": "all",
       "furnished": "all",
-      "n": 163,
-      "p25": 1211.1,
-      "p50": 1502.12,
-      "p75": 2150.24
+      "n": 162,
+      "p25": 1211.22,
+      "p50": 1504.25,
+      "p75": 2150.99
     },
     {
       "barrio": "Caballito",
@@ -1290,30 +1290,30 @@
       "bedrooms": 0,
       "channel": "all",
       "furnished": "all",
-      "n": 306,
-      "p25": 648.74,
-      "p50": 855.0,
-      "p75": 1132.0
+      "n": 303,
+      "p25": 646.76,
+      "p50": 852.03,
+      "p75": 1133.12
     },
     {
       "barrio": "Chacarita",
       "bedrooms": 0,
       "channel": "platform",
       "furnished": "all",
-      "n": 100,
-      "p25": 1057.0,
-      "p50": 1291.0,
-      "p75": 1548.0
+      "n": 97,
+      "p25": 1062.75,
+      "p50": 1315.5,
+      "p75": 1586.0
     },
     {
       "barrio": "Chacarita",
       "bedrooms": 0,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 99,
-      "p25": 1054.0,
-      "p50": 1284.0,
-      "p75": 1534.5
+      "n": 96,
+      "p25": 1060.0,
+      "p50": 1303.0,
+      "p75": 1586.0
     },
     {
       "barrio": "Chacarita",
@@ -1350,30 +1350,30 @@
       "bedrooms": 1,
       "channel": "all",
       "furnished": "all",
-      "n": 364,
-      "p25": 736.63,
-      "p50": 1106.67,
-      "p75": 1515.75
+      "n": 345,
+      "p25": 737.11,
+      "p50": 1122.0,
+      "p75": 1545.5
     },
     {
       "barrio": "Chacarita",
       "bedrooms": 1,
       "channel": "platform",
       "furnished": "all",
-      "n": 212,
-      "p25": 951.75,
-      "p50": 1287.5,
-      "p75": 1731.5
+      "n": 192,
+      "p25": 1002.0,
+      "p50": 1358.0,
+      "p75": 1745.0
     },
     {
       "barrio": "Chacarita",
       "bedrooms": 1,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 212,
-      "p25": 951.75,
-      "p50": 1287.5,
-      "p75": 1731.5
+      "n": 192,
+      "p25": 1002.0,
+      "p50": 1358.0,
+      "p75": 1745.0
     },
     {
       "barrio": "Chacarita",
@@ -1410,30 +1410,30 @@
       "bedrooms": 2,
       "channel": "all",
       "furnished": "all",
-      "n": 67,
-      "p25": 1113.47,
+      "n": 65,
+      "p25": 1103.71,
       "p50": 1848.5,
-      "p75": 2537.75
+      "p75": 2516.54
     },
     {
       "barrio": "Chacarita",
       "bedrooms": 2,
       "channel": "platform",
       "furnished": "all",
-      "n": 29,
-      "p25": 1862.75,
-      "p50": 2225.0,
-      "p75": 3114.33
+      "n": 27,
+      "p25": 1904.75,
+      "p50": 2239.0,
+      "p75": 3101.5
     },
     {
       "barrio": "Chacarita",
       "bedrooms": 2,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 29,
-      "p25": 1862.75,
-      "p50": 2225.0,
-      "p75": 3114.33
+      "n": 27,
+      "p25": 1904.75,
+      "p50": 2239.0,
+      "p75": 3101.5
     },
     {
       "barrio": "Chacarita",
@@ -1482,8 +1482,8 @@
       "furnished": "all",
       "n": 21,
       "p25": 1164.0,
-      "p50": 1358.0,
-      "p75": 1562.0
+      "p50": 1380.0,
+      "p75": 1567.0
     },
     {
       "barrio": "Coghlan",
@@ -1492,8 +1492,8 @@
       "furnished": "furnished",
       "n": 21,
       "p25": 1164.0,
-      "p50": 1358.0,
-      "p75": 1562.0
+      "p50": 1380.0,
+      "p75": 1567.0
     },
     {
       "barrio": "Coghlan",
@@ -1533,7 +1533,7 @@
       "n": 120,
       "p25": 693.45,
       "p50": 958.73,
-      "p75": 1283.6
+      "p75": 1282.7
     },
     {
       "barrio": "Coghlan",
@@ -1542,8 +1542,8 @@
       "furnished": "all",
       "n": 52,
       "p25": 1043.0,
-      "p50": 1259.0,
-      "p75": 1838.75
+      "p50": 1260.0,
+      "p75": 1849.5
     },
     {
       "barrio": "Coghlan",
@@ -1552,8 +1552,8 @@
       "furnished": "furnished",
       "n": 52,
       "p25": 1043.0,
-      "p50": 1259.0,
-      "p75": 1838.75
+      "p50": 1260.0,
+      "p75": 1849.5
     },
     {
       "barrio": "Coghlan",
@@ -1620,9 +1620,9 @@
       "bedrooms": 0,
       "channel": "all",
       "furnished": "all",
-      "n": 450,
-      "p25": 652.53,
-      "p50": 883.24,
+      "n": 446,
+      "p25": 648.21,
+      "p50": 875.87,
       "p75": 1291.36
     },
     {
@@ -1630,20 +1630,20 @@
       "bedrooms": 0,
       "channel": "platform",
       "furnished": "all",
-      "n": 115,
-      "p25": 1226.0,
-      "p50": 1393.0,
-      "p75": 1801.93
+      "n": 111,
+      "p25": 1205.25,
+      "p50": 1391.5,
+      "p75": 1796.57
     },
     {
       "barrio": "Colegiales",
       "bedrooms": 0,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 115,
-      "p25": 1226.0,
-      "p50": 1393.0,
-      "p75": 1801.93
+      "n": 111,
+      "p25": 1205.25,
+      "p50": 1391.5,
+      "p75": 1796.57
     },
     {
       "barrio": "Colegiales",
@@ -1680,30 +1680,30 @@
       "bedrooms": 1,
       "channel": "all",
       "furnished": "all",
-      "n": 733,
-      "p25": 841.63,
-      "p50": 1217.35,
-      "p75": 1842.5
+      "n": 720,
+      "p25": 841.98,
+      "p50": 1213.0,
+      "p75": 1843.5
     },
     {
       "barrio": "Colegiales",
       "bedrooms": 1,
       "channel": "platform",
       "furnished": "all",
-      "n": 298,
-      "p25": 1296.25,
-      "p50": 1654.5,
-      "p75": 2357.25
+      "n": 286,
+      "p25": 1311.25,
+      "p50": 1662.0,
+      "p75": 2428.0
     },
     {
       "barrio": "Colegiales",
       "bedrooms": 1,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 298,
-      "p25": 1296.25,
-      "p50": 1654.5,
-      "p75": 2357.25
+      "n": 286,
+      "p25": 1311.25,
+      "p50": 1662.0,
+      "p75": 2428.0
     },
     {
       "barrio": "Colegiales",
@@ -1740,10 +1740,10 @@
       "bedrooms": 2,
       "channel": "all",
       "furnished": "all",
-      "n": 254,
-      "p25": 1073.53,
-      "p50": 1474.64,
-      "p75": 2307.0
+      "n": 252,
+      "p25": 1073.28,
+      "p50": 1445.18,
+      "p75": 2360.43
     },
     {
       "barrio": "Colegiales",
@@ -1751,9 +1751,9 @@
       "channel": "platform",
       "furnished": "all",
       "n": 84,
-      "p25": 1872.0,
-      "p50": 2636.0,
-      "p75": 4553.73
+      "p25": 1811.0,
+      "p50": 2786.0,
+      "p75": 4669.0
     },
     {
       "barrio": "Colegiales",
@@ -1761,9 +1761,9 @@
       "channel": "platform",
       "furnished": "furnished",
       "n": 84,
-      "p25": 1872.0,
-      "p50": 2636.0,
-      "p75": 4553.73
+      "p25": 1811.0,
+      "p50": 2786.0,
+      "p75": 4669.0
     },
     {
       "barrio": "Colegiales",
@@ -1800,10 +1800,10 @@
       "bedrooms": 3,
       "channel": "all",
       "furnished": "all",
-      "n": 86,
-      "p25": 1363.69,
-      "p50": 1807.69,
-      "p75": 2836.54
+      "n": 85,
+      "p25": 1368.77,
+      "p50": 1814.65,
+      "p75": 2836.0
     },
     {
       "barrio": "Colegiales",
@@ -1860,30 +1860,30 @@
       "bedrooms": 0,
       "channel": "all",
       "furnished": "all",
-      "n": 262,
-      "p25": 522.98,
+      "n": 263,
+      "p25": 523.11,
       "p50": 645.57,
-      "p75": 844.65
+      "p75": 845.11
     },
     {
       "barrio": "Constitución",
       "bedrooms": 0,
       "channel": "platform",
       "furnished": "all",
-      "n": 57,
-      "p25": 735.0,
-      "p50": 1059.0,
-      "p75": 1366.0
+      "n": 59,
+      "p25": 718.0,
+      "p50": 1067.0,
+      "p75": 1370.0
     },
     {
       "barrio": "Constitución",
       "bedrooms": 0,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 57,
-      "p25": 735.0,
-      "p50": 1059.0,
-      "p75": 1366.0
+      "n": 59,
+      "p25": 718.0,
+      "p50": 1067.0,
+      "p75": 1370.0
     },
     {
       "barrio": "Constitución",
@@ -1920,30 +1920,30 @@
       "bedrooms": 1,
       "channel": "all",
       "furnished": "all",
-      "n": 329,
-      "p25": 625.7,
-      "p50": 831.24,
-      "p75": 1242.75
+      "n": 317,
+      "p25": 623.89,
+      "p50": 827.0,
+      "p75": 1235.75
     },
     {
       "barrio": "Constitución",
       "bedrooms": 1,
       "channel": "platform",
       "furnished": "all",
-      "n": 194,
-      "p25": 781.25,
-      "p50": 1147.5,
-      "p75": 1473.0
+      "n": 181,
+      "p25": 789.75,
+      "p50": 1163.0,
+      "p75": 1485.5
     },
     {
       "barrio": "Constitución",
       "bedrooms": 1,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 194,
-      "p25": 781.25,
-      "p50": 1147.5,
-      "p75": 1473.0
+      "n": 181,
+      "p25": 789.75,
+      "p50": 1163.0,
+      "p75": 1485.5
     },
     {
       "barrio": "Constitución",
@@ -1981,9 +1981,29 @@
       "channel": "all",
       "furnished": "all",
       "n": 63,
-      "p25": 772.35,
-      "p50": 1078.75,
-      "p75": 1481.34
+      "p25": 775.72,
+      "p50": 1085.68,
+      "p75": 1481.6
+    },
+    {
+      "barrio": "Constitución",
+      "bedrooms": 2,
+      "channel": "platform",
+      "furnished": "all",
+      "n": 17,
+      "p25": 1465.5,
+      "p50": 1774.0,
+      "p75": 2162.25
+    },
+    {
+      "barrio": "Constitución",
+      "bedrooms": 2,
+      "channel": "platform",
+      "furnished": "furnished",
+      "n": 17,
+      "p25": 1465.5,
+      "p50": 1774.0,
+      "p75": 2162.25
     },
     {
       "barrio": "Constitución",
@@ -2010,20 +2030,20 @@
       "bedrooms": 1,
       "channel": "all",
       "furnished": "all",
-      "n": 24,
-      "p25": 1108.0,
-      "p50": 1704.9,
-      "p75": 2145.71
+      "n": 25,
+      "p25": 1109.5,
+      "p50": 1638.45,
+      "p75": 2142.21
     },
     {
       "barrio": "La Lucila",
       "bedrooms": 2,
       "channel": "all",
       "furnished": "all",
-      "n": 24,
-      "p25": 1650.21,
-      "p50": 1956.54,
-      "p75": 2159.89
+      "n": 23,
+      "p25": 1608.07,
+      "p50": 1967.49,
+      "p75": 2173.47
     },
     {
       "barrio": "La Lucila",
@@ -2210,30 +2230,30 @@
       "bedrooms": 0,
       "channel": "all",
       "furnished": "all",
-      "n": 590,
-      "p25": 569.26,
+      "n": 597,
+      "p25": 570.24,
       "p50": 831.32,
-      "p75": 1117.01
+      "p75": 1126.58
     },
     {
       "barrio": "Monserrat",
       "bedrooms": 0,
       "channel": "platform",
       "furnished": "all",
-      "n": 247,
-      "p25": 920.25,
-      "p50": 1106.5,
-      "p75": 1462.0
+      "n": 250,
+      "p25": 907.0,
+      "p50": 1105.0,
+      "p75": 1422.0
     },
     {
       "barrio": "Monserrat",
       "bedrooms": 0,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 247,
-      "p25": 920.25,
-      "p50": 1106.5,
-      "p75": 1462.0
+      "n": 250,
+      "p25": 907.0,
+      "p50": 1105.0,
+      "p75": 1422.0
     },
     {
       "barrio": "Monserrat",
@@ -2270,30 +2290,30 @@
       "bedrooms": 1,
       "channel": "all",
       "furnished": "all",
-      "n": 947,
-      "p25": 678.83,
-      "p50": 992.5,
-      "p75": 1440.75
+      "n": 880,
+      "p25": 706.54,
+      "p50": 1021.0,
+      "p75": 1459.0
     },
     {
       "barrio": "Monserrat",
       "bedrooms": 1,
       "channel": "platform",
       "furnished": "all",
-      "n": 679,
-      "p25": 832.75,
-      "p50": 1161.5,
-      "p75": 1596.75
+      "n": 610,
+      "p25": 907.0,
+      "p50": 1207.0,
+      "p75": 1608.0
     },
     {
       "barrio": "Monserrat",
       "bedrooms": 1,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 679,
-      "p25": 832.75,
-      "p50": 1161.5,
-      "p75": 1596.75
+      "n": 610,
+      "p25": 907.0,
+      "p50": 1207.0,
+      "p75": 1608.0
     },
     {
       "barrio": "Monserrat",
@@ -2330,30 +2350,30 @@
       "bedrooms": 2,
       "channel": "all",
       "furnished": "all",
-      "n": 232,
-      "p25": 903.28,
-      "p50": 1334.0,
-      "p75": 1912.49
+      "n": 227,
+      "p25": 900.42,
+      "p50": 1333.5,
+      "p75": 1895.5
     },
     {
       "barrio": "Monserrat",
       "bedrooms": 2,
       "channel": "platform",
       "furnished": "all",
-      "n": 101,
-      "p25": 1489.5,
-      "p50": 1821.5,
-      "p75": 2349.75
+      "n": 97,
+      "p25": 1544.0,
+      "p50": 1807.0,
+      "p75": 2326.0
     },
     {
       "barrio": "Monserrat",
       "bedrooms": 2,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 101,
-      "p25": 1489.5,
-      "p50": 1821.5,
-      "p75": 2349.75
+      "n": 97,
+      "p25": 1544.0,
+      "p50": 1807.0,
+      "p75": 2326.0
     },
     {
       "barrio": "Monserrat",
@@ -2390,30 +2410,30 @@
       "bedrooms": 3,
       "channel": "all",
       "furnished": "all",
-      "n": 53,
-      "p25": 1097.03,
-      "p50": 1810.0,
-      "p75": 2882.0
+      "n": 51,
+      "p25": 1087.33,
+      "p50": 1730.28,
+      "p75": 2735.75
     },
     {
       "barrio": "Monserrat",
       "bedrooms": 3,
       "channel": "platform",
       "furnished": "all",
-      "n": 24,
-      "p25": 2007.34,
-      "p50": 3058.0,
-      "p75": 3984.0
+      "n": 22,
+      "p25": 2007.17,
+      "p50": 2903.0,
+      "p75": 4209.0
     },
     {
       "barrio": "Monserrat",
       "bedrooms": 3,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 24,
-      "p25": 2007.34,
-      "p50": 3058.0,
-      "p75": 3984.0
+      "n": 22,
+      "p25": 2007.17,
+      "p50": 2903.0,
+      "p75": 4209.0
     },
     {
       "barrio": "Monserrat",
@@ -2430,40 +2450,40 @@
       "bedrooms": 4,
       "channel": "all",
       "furnished": "all",
-      "n": 26,
-      "p25": 1698.36,
-      "p50": 3148.0,
-      "p75": 5403.17
+      "n": 25,
+      "p25": 1693.77,
+      "p50": 2375.0,
+      "p75": 5073.78
     },
     {
       "barrio": "Núñez",
       "bedrooms": 0,
       "channel": "all",
       "furnished": "all",
-      "n": 443,
-      "p25": 653.15,
-      "p50": 822.99,
-      "p75": 1121.64
+      "n": 439,
+      "p25": 652.33,
+      "p50": 820.67,
+      "p75": 1116.98
     },
     {
       "barrio": "Núñez",
       "bedrooms": 0,
       "channel": "platform",
       "furnished": "all",
-      "n": 93,
-      "p25": 1099.5,
-      "p50": 1291.0,
-      "p75": 1589.25
+      "n": 90,
+      "p25": 1102.0,
+      "p50": 1313.0,
+      "p75": 1611.35
     },
     {
       "barrio": "Núñez",
       "bedrooms": 0,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 93,
-      "p25": 1099.5,
-      "p50": 1291.0,
-      "p75": 1589.25
+      "n": 90,
+      "p25": 1102.0,
+      "p50": 1313.0,
+      "p75": 1611.35
     },
     {
       "barrio": "Núñez",
@@ -2500,9 +2520,9 @@
       "bedrooms": 1,
       "channel": "all",
       "furnished": "all",
-      "n": 704,
+      "n": 698,
       "p25": 832.23,
-      "p50": 1101.44,
+      "p50": 1106.59,
       "p75": 1516.17
     },
     {
@@ -2510,20 +2530,20 @@
       "bedrooms": 1,
       "channel": "platform",
       "furnished": "all",
-      "n": 222,
-      "p25": 1208.0,
-      "p50": 1533.0,
-      "p75": 2063.0
+      "n": 216,
+      "p25": 1218.75,
+      "p50": 1542.5,
+      "p75": 2093.5
     },
     {
       "barrio": "Núñez",
       "bedrooms": 1,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 222,
-      "p25": 1208.0,
-      "p50": 1533.0,
-      "p75": 2063.0
+      "n": 216,
+      "p25": 1218.75,
+      "p50": 1542.5,
+      "p75": 2093.5
     },
     {
       "barrio": "Núñez",
@@ -2560,30 +2580,30 @@
       "bedrooms": 2,
       "channel": "all",
       "furnished": "all",
-      "n": 258,
-      "p25": 1287.0,
-      "p50": 1686.95,
-      "p75": 2445.47
+      "n": 257,
+      "p25": 1271.5,
+      "p50": 1650.5,
+      "p75": 2446.54
     },
     {
       "barrio": "Núñez",
       "bedrooms": 2,
       "channel": "platform",
       "furnished": "all",
-      "n": 56,
-      "p25": 1807.75,
-      "p50": 2637.5,
-      "p75": 3667.52
+      "n": 55,
+      "p25": 1801.0,
+      "p50": 2646.0,
+      "p75": 3722.0
     },
     {
       "barrio": "Núñez",
       "bedrooms": 2,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 56,
-      "p25": 1807.75,
-      "p50": 2637.5,
-      "p75": 3667.52
+      "n": 55,
+      "p25": 1801.0,
+      "p50": 2646.0,
+      "p75": 3722.0
     },
     {
       "barrio": "Núñez",
@@ -2662,7 +2682,7 @@
       "furnished": "all",
       "n": 32,
       "p25": 5216.87,
-      "p50": 8518.19,
+      "p50": 8485.41,
       "p75": 10478.7
     },
     {
@@ -2801,29 +2821,29 @@
       "channel": "all",
       "furnished": "all",
       "n": 179,
-      "p25": 670.81,
-      "p50": 977.58,
-      "p75": 1493.06
+      "p25": 662.96,
+      "p50": 951.36,
+      "p75": 1492.89
     },
     {
       "barrio": "Olivos",
       "bedrooms": 1,
       "channel": "platform",
       "furnished": "all",
-      "n": 44,
-      "p25": 1383.25,
-      "p50": 1900.77,
-      "p75": 2749.25
+      "n": 40,
+      "p25": 1406.0,
+      "p50": 1903.0,
+      "p75": 2656.5
     },
     {
       "barrio": "Olivos",
       "bedrooms": 1,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 44,
-      "p25": 1383.25,
-      "p50": 1900.77,
-      "p75": 2749.25
+      "n": 40,
+      "p25": 1406.0,
+      "p50": 1903.0,
+      "p75": 2656.5
     },
     {
       "barrio": "Olivos",
@@ -2852,7 +2872,7 @@
       "furnished": "all",
       "n": 158,
       "p25": 1006.37,
-      "p50": 1658.88,
+      "p50": 1636.01,
       "p75": 2320.45
     },
     {
@@ -2900,30 +2920,30 @@
       "bedrooms": 0,
       "channel": "all",
       "furnished": "all",
-      "n": 4240,
-      "p25": 759.35,
-      "p50": 1107.0,
-      "p75": 1531.5
+      "n": 4172,
+      "p25": 756.26,
+      "p50": 1098.0,
+      "p75": 1521.25
     },
     {
       "barrio": "Palermo",
       "bedrooms": 0,
       "channel": "platform",
       "furnished": "all",
-      "n": 1922,
-      "p25": 1235.0,
-      "p50": 1500.0,
-      "p75": 1880.0
+      "n": 1853,
+      "p25": 1234.25,
+      "p50": 1496.0,
+      "p75": 1878.0
     },
     {
       "barrio": "Palermo",
       "bedrooms": 0,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 1916,
-      "p25": 1235.0,
-      "p50": 1497.0,
-      "p75": 1875.0
+      "n": 1849,
+      "p25": 1234.0,
+      "p50": 1496.0,
+      "p75": 1874.0
     },
     {
       "barrio": "Palermo",
@@ -2960,30 +2980,30 @@
       "bedrooms": 1,
       "channel": "all",
       "furnished": "all",
-      "n": 6435,
-      "p25": 993.87,
-      "p50": 1401.72,
-      "p75": 1913.0
+      "n": 6255,
+      "p25": 999.54,
+      "p50": 1400.5,
+      "p75": 1903.25
     },
     {
       "barrio": "Palermo",
       "bedrooms": 1,
       "channel": "platform",
       "furnished": "all",
-      "n": 3719,
-      "p25": 1253.25,
-      "p50": 1671.0,
-      "p75": 2224.0
+      "n": 3549,
+      "p25": 1269.25,
+      "p50": 1675.0,
+      "p75": 2232.5
     },
     {
       "barrio": "Palermo",
       "bedrooms": 1,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 3719,
-      "p25": 1253.25,
-      "p50": 1671.0,
-      "p75": 2224.0
+      "n": 3548,
+      "p25": 1269.0,
+      "p50": 1675.0,
+      "p75": 2233.0
     },
     {
       "barrio": "Palermo",
@@ -3020,30 +3040,30 @@
       "bedrooms": 2,
       "channel": "all",
       "furnished": "all",
-      "n": 2325,
-      "p25": 1488.0,
-      "p50": 2148.0,
-      "p75": 3077.2
+      "n": 2290,
+      "p25": 1486.71,
+      "p50": 2135.23,
+      "p75": 3036.25
     },
     {
       "barrio": "Palermo",
       "bedrooms": 2,
       "channel": "platform",
       "furnished": "all",
-      "n": 901,
-      "p25": 2060.5,
-      "p50": 2865.5,
-      "p75": 4019.5
+      "n": 874,
+      "p25": 2033.0,
+      "p50": 2852.0,
+      "p75": 4001.0
     },
     {
       "barrio": "Palermo",
       "bedrooms": 2,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 901,
-      "p25": 2060.0,
-      "p50": 2864.0,
-      "p75": 4015.0
+      "n": 874,
+      "p25": 2032.75,
+      "p50": 2851.0,
+      "p75": 4001.0
     },
     {
       "barrio": "Palermo",
@@ -3080,38 +3100,38 @@
       "bedrooms": 3,
       "channel": "all",
       "furnished": "all",
-      "n": 742,
-      "p25": 1989.0,
-      "p50": 3221.45,
-      "p75": 5437.38
+      "n": 729,
+      "p25": 1981.11,
+      "p50": 3210.14,
+      "p75": 5391.71
     },
     {
       "barrio": "Palermo",
       "bedrooms": 3,
       "channel": "platform",
       "furnished": "all",
-      "n": 213,
-      "p25": 3024.0,
-      "p50": 4431.0,
-      "p75": 7386.0
+      "n": 202,
+      "p25": 3034.5,
+      "p50": 4427.0,
+      "p75": 7242.0
     },
     {
       "barrio": "Palermo",
       "bedrooms": 3,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 213,
-      "p25": 3024.0,
-      "p50": 4431.0,
-      "p75": 7386.0
+      "n": 202,
+      "p25": 3034.5,
+      "p50": 4427.0,
+      "p75": 7242.0
     },
     {
       "barrio": "Palermo",
       "bedrooms": 3,
       "channel": "direct",
       "furnished": "all",
-      "n": 541,
-      "p25": 1755.0,
+      "n": 540,
+      "p25": 1754.39,
       "p50": 2722.22,
       "p75": 4725.7
     },
@@ -3120,10 +3140,10 @@
       "bedrooms": 3,
       "channel": "direct",
       "furnished": "furnished",
-      "n": 190,
-      "p25": 1945.3,
-      "p50": 2746.42,
-      "p75": 4049.71
+      "n": 189,
+      "p25": 1945.17,
+      "p50": 2738.17,
+      "p75": 4061.66
     },
     {
       "barrio": "Palermo",
@@ -3140,30 +3160,30 @@
       "bedrooms": 4,
       "channel": "all",
       "furnished": "all",
-      "n": 218,
-      "p25": 3429.62,
-      "p50": 5482.0,
-      "p75": 9229.58
+      "n": 209,
+      "p25": 3426.5,
+      "p50": 5511.26,
+      "p75": 8811.99
     },
     {
       "barrio": "Palermo",
       "bedrooms": 4,
       "channel": "platform",
       "furnished": "all",
-      "n": 90,
-      "p25": 6078.5,
-      "p50": 9660.0,
-      "p75": 14027.5
+      "n": 83,
+      "p25": 6163.0,
+      "p50": 9634.0,
+      "p75": 14312.0
     },
     {
       "barrio": "Palermo",
       "bedrooms": 4,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 90,
-      "p25": 6078.5,
-      "p50": 9660.0,
-      "p75": 14027.5
+      "n": 83,
+      "p25": 6163.0,
+      "p50": 9634.0,
+      "p75": 14312.0
     },
     {
       "barrio": "Palermo",
@@ -3410,7 +3430,7 @@
       "bedrooms": 0,
       "channel": "all",
       "furnished": "all",
-      "n": 351,
+      "n": 350,
       "p25": 1230.3,
       "p50": 1512.94,
       "p75": 1824.66
@@ -3421,8 +3441,8 @@
       "channel": "platform",
       "furnished": "all",
       "n": 43,
-      "p25": 1878.75,
-      "p50": 2453.5,
+      "p25": 1860.5,
+      "p50": 2411.5,
       "p75": 2891.0
     },
     {
@@ -3432,7 +3452,7 @@
       "furnished": "furnished",
       "n": 42,
       "p25": 1828.0,
-      "p50": 2449.0,
+      "p50": 2429.0,
       "p75": 2914.0
     },
     {
@@ -3470,30 +3490,30 @@
       "bedrooms": 1,
       "channel": "all",
       "furnished": "all",
-      "n": 981,
+      "n": 975,
       "p25": 1902.75,
-      "p50": 2553.55,
-      "p75": 3497.5
+      "p50": 2553.0,
+      "p75": 3495.0
     },
     {
       "barrio": "Puerto Madero",
       "bedrooms": 1,
       "channel": "platform",
       "furnished": "all",
-      "n": 213,
-      "p25": 2357.0,
+      "n": 207,
+      "p25": 2344.5,
       "p50": 3303.0,
-      "p75": 4278.0
+      "p75": 4259.0
     },
     {
       "barrio": "Puerto Madero",
       "bedrooms": 1,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 212,
-      "p25": 2363.0,
+      "n": 206,
+      "p25": 2362.0,
       "p50": 3317.0,
-      "p75": 4282.5
+      "p75": 4268.5
     },
     {
       "barrio": "Puerto Madero",
@@ -3530,30 +3550,30 @@
       "bedrooms": 2,
       "channel": "all",
       "furnished": "all",
-      "n": 502,
-      "p25": 2855.41,
-      "p50": 3627.76,
-      "p75": 4814.47
+      "n": 503,
+      "p25": 2856.08,
+      "p50": 3628.62,
+      "p75": 4809.62
     },
     {
       "barrio": "Puerto Madero",
       "bedrooms": 2,
       "channel": "platform",
       "furnished": "all",
-      "n": 70,
-      "p25": 3041.5,
-      "p50": 4048.0,
-      "p75": 5340.0
+      "n": 71,
+      "p25": 3046.25,
+      "p50": 4168.0,
+      "p75": 5368.5
     },
     {
       "barrio": "Puerto Madero",
       "bedrooms": 2,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 70,
-      "p25": 3041.5,
-      "p50": 4048.0,
-      "p75": 5340.0
+      "n": 71,
+      "p25": 3046.25,
+      "p50": 4168.0,
+      "p75": 5368.5
     },
     {
       "barrio": "Puerto Madero",
@@ -3650,30 +3670,30 @@
       "bedrooms": 0,
       "channel": "all",
       "furnished": "all",
-      "n": 1712,
-      "p25": 645.62,
-      "p50": 907.5,
-      "p75": 1312.5
+      "n": 1709,
+      "p25": 644.25,
+      "p50": 900.0,
+      "p75": 1305.0
     },
     {
       "barrio": "Recoleta",
       "bedrooms": 0,
       "channel": "platform",
       "furnished": "all",
-      "n": 676,
-      "p25": 1085.0,
-      "p50": 1346.0,
-      "p75": 1724.75
+      "n": 668,
+      "p25": 1068.0,
+      "p50": 1337.0,
+      "p75": 1690.0
     },
     {
       "barrio": "Recoleta",
       "bedrooms": 0,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 676,
-      "p25": 1085.0,
-      "p50": 1346.0,
-      "p75": 1724.75
+      "n": 668,
+      "p25": 1068.0,
+      "p50": 1337.0,
+      "p75": 1690.0
     },
     {
       "barrio": "Recoleta",
@@ -3710,30 +3730,30 @@
       "bedrooms": 1,
       "channel": "all",
       "furnished": "all",
-      "n": 2843,
-      "p25": 822.97,
-      "p50": 1192.37,
-      "p75": 1637.0
+      "n": 2790,
+      "p25": 822.43,
+      "p50": 1188.5,
+      "p75": 1626.0
     },
     {
       "barrio": "Recoleta",
       "bedrooms": 1,
       "channel": "platform",
       "furnished": "all",
-      "n": 1575,
-      "p25": 1160.25,
-      "p50": 1469.0,
-      "p75": 1880.0
+      "n": 1521,
+      "p25": 1164.0,
+      "p50": 1467.0,
+      "p75": 1866.0
     },
     {
       "barrio": "Recoleta",
       "bedrooms": 1,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 1575,
-      "p25": 1160.25,
-      "p50": 1469.0,
-      "p75": 1880.0
+      "n": 1521,
+      "p25": 1164.0,
+      "p50": 1467.0,
+      "p75": 1866.0
     },
     {
       "barrio": "Recoleta",
@@ -3770,30 +3790,30 @@
       "bedrooms": 2,
       "channel": "all",
       "furnished": "all",
-      "n": 1159,
-      "p25": 1307.0,
-      "p50": 1912.0,
-      "p75": 2747.0
+      "n": 1146,
+      "p25": 1304.13,
+      "p50": 1893.8,
+      "p75": 2704.22
     },
     {
       "barrio": "Recoleta",
       "bedrooms": 2,
       "channel": "platform",
       "furnished": "all",
-      "n": 439,
-      "p25": 1922.0,
-      "p50": 2535.0,
-      "p75": 3404.0
+      "n": 428,
+      "p25": 1912.75,
+      "p50": 2503.5,
+      "p75": 3397.5
     },
     {
       "barrio": "Recoleta",
       "bedrooms": 2,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 439,
-      "p25": 1922.0,
-      "p50": 2535.0,
-      "p75": 3404.0
+      "n": 428,
+      "p25": 1912.75,
+      "p50": 2503.5,
+      "p75": 3397.5
     },
     {
       "barrio": "Recoleta",
@@ -3830,30 +3850,30 @@
       "bedrooms": 3,
       "channel": "all",
       "furnished": "all",
-      "n": 507,
+      "n": 504,
       "p25": 1774.5,
-      "p50": 2605.79,
-      "p75": 3701.59
+      "p50": 2595.51,
+      "p75": 3698.16
     },
     {
       "barrio": "Recoleta",
       "bedrooms": 3,
       "channel": "platform",
       "furnished": "all",
-      "n": 126,
+      "n": 120,
       "p25": 2846.75,
       "p50": 3653.0,
-      "p75": 4791.5
+      "p75": 4632.5
     },
     {
       "barrio": "Recoleta",
       "bedrooms": 3,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 126,
+      "n": 120,
       "p25": 2846.75,
       "p50": 3653.0,
-      "p75": 4791.5
+      "p75": 4632.5
     },
     {
       "barrio": "Recoleta",
@@ -3890,30 +3910,30 @@
       "bedrooms": 4,
       "channel": "all",
       "furnished": "all",
-      "n": 125,
-      "p25": 3030.31,
-      "p50": 4168.74,
-      "p75": 5980.22
+      "n": 126,
+      "p25": 3013.94,
+      "p50": 4128.93,
+      "p75": 5917.26
     },
     {
       "barrio": "Recoleta",
       "bedrooms": 4,
       "channel": "platform",
       "furnished": "all",
-      "n": 30,
-      "p25": 4806.0,
-      "p50": 6955.0,
-      "p75": 9173.75
+      "n": 31,
+      "p25": 4776.0,
+      "p50": 6890.0,
+      "p75": 9200.0
     },
     {
       "barrio": "Recoleta",
       "bedrooms": 4,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 30,
-      "p25": 4806.0,
-      "p50": 6955.0,
-      "p75": 9173.75
+      "n": 31,
+      "p25": 4776.0,
+      "p50": 6890.0,
+      "p75": 9200.0
     },
     {
       "barrio": "Recoleta",
@@ -3950,30 +3970,30 @@
       "bedrooms": 0,
       "channel": "all",
       "furnished": "all",
-      "n": 579,
-      "p25": 625.35,
-      "p50": 907.0,
-      "p75": 1218.0
+      "n": 572,
+      "p25": 624.59,
+      "p50": 900.4,
+      "p75": 1212.71
     },
     {
       "barrio": "Retiro",
       "bedrooms": 0,
       "channel": "platform",
       "furnished": "all",
-      "n": 229,
-      "p25": 976.75,
-      "p50": 1197.5,
-      "p75": 1556.5
+      "n": 220,
+      "p25": 979.5,
+      "p50": 1197.0,
+      "p75": 1538.5
     },
     {
       "barrio": "Retiro",
       "bedrooms": 0,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 229,
-      "p25": 976.75,
-      "p50": 1197.5,
-      "p75": 1556.5
+      "n": 220,
+      "p25": 979.5,
+      "p50": 1197.0,
+      "p75": 1538.5
     },
     {
       "barrio": "Retiro",
@@ -4010,9 +4030,9 @@
       "bedrooms": 1,
       "channel": "all",
       "furnished": "all",
-      "n": 907,
-      "p25": 850.23,
-      "p50": 1123.05,
+      "n": 894,
+      "p25": 842.84,
+      "p50": 1119.5,
       "p75": 1539.5
     },
     {
@@ -4020,20 +4040,20 @@
       "bedrooms": 1,
       "channel": "platform",
       "furnished": "all",
-      "n": 527,
-      "p25": 1060.25,
-      "p50": 1357.32,
-      "p75": 1789.75
+      "n": 515,
+      "p25": 1047.25,
+      "p50": 1337.5,
+      "p75": 1788.5
     },
     {
       "barrio": "Retiro",
       "bedrooms": 1,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 527,
-      "p25": 1060.25,
-      "p50": 1357.32,
-      "p75": 1789.75
+      "n": 515,
+      "p25": 1047.25,
+      "p50": 1337.5,
+      "p75": 1788.5
     },
     {
       "barrio": "Retiro",
@@ -4070,30 +4090,30 @@
       "bedrooms": 2,
       "channel": "all",
       "furnished": "all",
-      "n": 378,
-      "p25": 1344.57,
-      "p50": 1866.0,
-      "p75": 2629.27
+      "n": 370,
+      "p25": 1343.68,
+      "p50": 1858.0,
+      "p75": 2613.0
     },
     {
       "barrio": "Retiro",
       "bedrooms": 2,
       "channel": "platform",
       "furnished": "all",
-      "n": 172,
-      "p25": 1671.0,
+      "n": 166,
+      "p25": 1657.0,
       "p50": 2283.5,
-      "p75": 3283.5
+      "p75": 3297.25
     },
     {
       "barrio": "Retiro",
       "bedrooms": 2,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 172,
-      "p25": 1671.0,
+      "n": 166,
+      "p25": 1657.0,
       "p50": 2283.5,
-      "p75": 3283.5
+      "p75": 3297.25
     },
     {
       "barrio": "Retiro",
@@ -4130,30 +4150,30 @@
       "bedrooms": 3,
       "channel": "all",
       "furnished": "all",
-      "n": 217,
-      "p25": 2276.62,
-      "p50": 3231.16,
-      "p75": 4090.8
+      "n": 209,
+      "p25": 2240.6,
+      "p50": 3223.68,
+      "p75": 4087.94
     },
     {
       "barrio": "Retiro",
       "bedrooms": 3,
       "channel": "platform",
       "furnished": "all",
-      "n": 56,
-      "p25": 2403.0,
-      "p50": 3515.0,
-      "p75": 5084.5
+      "n": 48,
+      "p25": 2372.0,
+      "p50": 3551.5,
+      "p75": 5184.5
     },
     {
       "barrio": "Retiro",
       "bedrooms": 3,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 56,
-      "p25": 2403.0,
-      "p50": 3515.0,
-      "p75": 5084.5
+      "n": 48,
+      "p25": 2372.0,
+      "p50": 3551.5,
+      "p75": 5184.5
     },
     {
       "barrio": "Retiro",
@@ -4201,7 +4221,7 @@
       "channel": "platform",
       "furnished": "all",
       "n": 21,
-      "p25": 3908.0,
+      "p25": 3854.0,
       "p50": 5737.0,
       "p75": 10018.0
     },
@@ -4211,7 +4231,7 @@
       "channel": "platform",
       "furnished": "furnished",
       "n": 21,
-      "p25": 3908.0,
+      "p25": 3854.0,
       "p50": 5737.0,
       "p75": 10018.0
     },
@@ -4240,30 +4260,30 @@
       "bedrooms": 0,
       "channel": "all",
       "furnished": "all",
-      "n": 148,
-      "p25": 515.85,
+      "n": 147,
+      "p25": 515.35,
       "p50": 566.41,
-      "p75": 658.72
+      "p75": 656.48
     },
     {
       "barrio": "San Cristóbal",
       "bedrooms": 0,
       "channel": "platform",
       "furnished": "all",
-      "n": 30,
+      "n": 29,
       "p25": 949.0,
-      "p50": 1067.5,
-      "p75": 1200.25
+      "p50": 1061.0,
+      "p75": 1210.5
     },
     {
       "barrio": "San Cristóbal",
       "bedrooms": 0,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 30,
+      "n": 29,
       "p25": 949.0,
-      "p50": 1067.5,
-      "p75": 1200.25
+      "p50": 1061.0,
+      "p75": 1210.5
     },
     {
       "barrio": "San Cristóbal",
@@ -4300,30 +4320,30 @@
       "bedrooms": 1,
       "channel": "all",
       "furnished": "all",
-      "n": 223,
-      "p25": 593.8,
-      "p50": 743.16,
-      "p75": 943.5
+      "n": 215,
+      "p25": 591.57,
+      "p50": 740.85,
+      "p75": 935.63
     },
     {
       "barrio": "San Cristóbal",
       "bedrooms": 1,
       "channel": "platform",
       "furnished": "all",
-      "n": 96,
-      "p25": 779.5,
-      "p50": 1022.5,
-      "p75": 1365.0
+      "n": 86,
+      "p25": 814.0,
+      "p50": 1033.0,
+      "p75": 1338.0
     },
     {
       "barrio": "San Cristóbal",
       "bedrooms": 1,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 96,
-      "p25": 779.5,
-      "p50": 1022.5,
-      "p75": 1365.0
+      "n": 86,
+      "p25": 814.0,
+      "p50": 1033.0,
+      "p75": 1338.0
     },
     {
       "barrio": "San Cristóbal",
@@ -4360,10 +4380,10 @@
       "bedrooms": 2,
       "channel": "all",
       "furnished": "all",
-      "n": 66,
-      "p25": 715.68,
-      "p50": 879.12,
-      "p75": 1274.49
+      "n": 68,
+      "p25": 715.69,
+      "p50": 880.05,
+      "p75": 1298.0
     },
     {
       "barrio": "San Cristóbal",
@@ -4390,30 +4410,30 @@
       "bedrooms": 0,
       "channel": "all",
       "furnished": "all",
-      "n": 737,
-      "p25": 617.04,
-      "p50": 891.96,
-      "p75": 1210.0
+      "n": 732,
+      "p25": 616.65,
+      "p50": 887.63,
+      "p75": 1188.23
     },
     {
       "barrio": "San Nicolás",
       "bedrooms": 0,
       "channel": "platform",
       "furnished": "all",
-      "n": 364,
-      "p25": 977.5,
-      "p50": 1201.0,
-      "p75": 1515.5
+      "n": 359,
+      "p25": 985.0,
+      "p50": 1176.0,
+      "p75": 1504.0
     },
     {
       "barrio": "San Nicolás",
       "bedrooms": 0,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 364,
-      "p25": 977.5,
-      "p50": 1201.0,
-      "p75": 1515.5
+      "n": 359,
+      "p25": 985.0,
+      "p50": 1176.0,
+      "p75": 1504.0
     },
     {
       "barrio": "San Nicolás",
@@ -4450,30 +4470,30 @@
       "bedrooms": 1,
       "channel": "all",
       "furnished": "all",
-      "n": 1391,
-      "p25": 775.14,
-      "p50": 1128.5,
-      "p75": 1533.0
+      "n": 1357,
+      "p25": 776.75,
+      "p50": 1125.5,
+      "p75": 1527.25
     },
     {
       "barrio": "San Nicolás",
       "bedrooms": 1,
       "channel": "platform",
       "furnished": "all",
-      "n": 1029,
-      "p25": 993.75,
-      "p50": 1267.99,
-      "p75": 1663.75
+      "n": 993,
+      "p25": 1000.0,
+      "p50": 1272.5,
+      "p75": 1655.24
     },
     {
       "barrio": "San Nicolás",
       "bedrooms": 1,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 1028,
-      "p25": 993.5,
-      "p50": 1267.99,
-      "p75": 1662.5
+      "n": 992,
+      "p25": 1000.0,
+      "p50": 1272.0,
+      "p75": 1649.98
     },
     {
       "barrio": "San Nicolás",
@@ -4510,30 +4530,30 @@
       "bedrooms": 2,
       "channel": "all",
       "furnished": "all",
-      "n": 473,
-      "p25": 1069.49,
-      "p50": 1619.57,
-      "p75": 2287.25
+      "n": 456,
+      "p25": 1066.89,
+      "p50": 1600.58,
+      "p75": 2287.75
     },
     {
       "barrio": "San Nicolás",
       "bedrooms": 2,
       "channel": "platform",
       "furnished": "all",
-      "n": 287,
-      "p25": 1644.5,
+      "n": 269,
+      "p25": 1648.0,
       "p50": 2010.0,
-      "p75": 2611.0
+      "p75": 2619.25
     },
     {
       "barrio": "San Nicolás",
       "bedrooms": 2,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 287,
-      "p25": 1644.5,
+      "n": 269,
+      "p25": 1648.0,
       "p50": 2010.0,
-      "p75": 2611.0
+      "p75": 2619.25
     },
     {
       "barrio": "San Nicolás",
@@ -4570,30 +4590,30 @@
       "bedrooms": 3,
       "channel": "all",
       "furnished": "all",
-      "n": 150,
-      "p25": 1184.84,
+      "n": 148,
+      "p25": 1183.86,
       "p50": 1851.33,
-      "p75": 3101.5
+      "p75": 3128.5
     },
     {
       "barrio": "San Nicolás",
       "bedrooms": 3,
       "channel": "platform",
       "furnished": "all",
-      "n": 65,
-      "p25": 2402.5,
-      "p50": 3036.0,
-      "p75": 3732.66
+      "n": 63,
+      "p25": 2438.0,
+      "p50": 3088.0,
+      "p75": 3763.0
     },
     {
       "barrio": "San Nicolás",
       "bedrooms": 3,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 65,
-      "p25": 2402.5,
-      "p50": 3036.0,
-      "p75": 3732.66
+      "n": 63,
+      "p25": 2438.0,
+      "p50": 3088.0,
+      "p75": 3763.0
     },
     {
       "barrio": "San Nicolás",
@@ -4630,30 +4650,30 @@
       "bedrooms": 4,
       "channel": "all",
       "furnished": "all",
-      "n": 66,
-      "p25": 1639.06,
-      "p50": 4523.0,
-      "p75": 6354.0
+      "n": 65,
+      "p25": 1610.81,
+      "p50": 4787.0,
+      "p75": 6484.0
     },
     {
       "barrio": "San Nicolás",
       "bedrooms": 4,
       "channel": "platform",
       "furnished": "all",
-      "n": 40,
-      "p25": 4036.75,
-      "p50": 5910.0,
-      "p75": 8712.0
+      "n": 39,
+      "p25": 4295.0,
+      "p50": 5964.0,
+      "p75": 8767.0
     },
     {
       "barrio": "San Nicolás",
       "bedrooms": 4,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 40,
-      "p25": 4036.75,
-      "p50": 5910.0,
-      "p75": 8712.0
+      "n": 39,
+      "p25": 4295.0,
+      "p50": 5964.0,
+      "p75": 8767.0
     },
     {
       "barrio": "San Nicolás",
@@ -4670,30 +4690,30 @@
       "bedrooms": 0,
       "channel": "all",
       "furnished": "all",
-      "n": 307,
-      "p25": 652.7,
-      "p50": 895.8,
-      "p75": 1328.18
+      "n": 304,
+      "p25": 653.78,
+      "p50": 890.91,
+      "p75": 1301.02
     },
     {
       "barrio": "San Telmo",
       "bedrooms": 0,
       "channel": "platform",
       "furnished": "all",
-      "n": 101,
-      "p25": 963.5,
-      "p50": 1239.0,
-      "p75": 1772.5
+      "n": 97,
+      "p25": 955.0,
+      "p50": 1226.0,
+      "p75": 1678.0
     },
     {
       "barrio": "San Telmo",
       "bedrooms": 0,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 101,
-      "p25": 963.5,
-      "p50": 1239.0,
-      "p75": 1772.5
+      "n": 97,
+      "p25": 955.0,
+      "p50": 1226.0,
+      "p75": 1678.0
     },
     {
       "barrio": "San Telmo",
@@ -4730,30 +4750,30 @@
       "bedrooms": 1,
       "channel": "all",
       "furnished": "all",
-      "n": 609,
-      "p25": 796.75,
-      "p50": 1150.0,
-      "p75": 1809.25
+      "n": 582,
+      "p25": 798.0,
+      "p50": 1148.0,
+      "p75": 1791.0
     },
     {
       "barrio": "San Telmo",
       "bedrooms": 1,
       "channel": "platform",
       "furnished": "all",
-      "n": 401,
-      "p25": 939.0,
-      "p50": 1343.0,
-      "p75": 2033.0
+      "n": 374,
+      "p25": 956.25,
+      "p50": 1341.0,
+      "p75": 2055.75
     },
     {
       "barrio": "San Telmo",
       "bedrooms": 1,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 401,
-      "p25": 939.0,
-      "p50": 1343.0,
-      "p75": 2033.0
+      "n": 374,
+      "p25": 956.25,
+      "p50": 1341.0,
+      "p75": 2055.75
     },
     {
       "barrio": "San Telmo",
@@ -4790,30 +4810,30 @@
       "bedrooms": 2,
       "channel": "all",
       "furnished": "all",
-      "n": 173,
+      "n": 169,
       "p25": 932.16,
-      "p50": 1438.0,
-      "p75": 2365.89
+      "p50": 1436.1,
+      "p75": 2352.0
     },
     {
       "barrio": "San Telmo",
       "bedrooms": 2,
       "channel": "platform",
       "furnished": "all",
-      "n": 80,
+      "n": 76,
       "p25": 1437.53,
-      "p50": 1769.5,
-      "p75": 2780.25
+      "p50": 1785.5,
+      "p75": 2756.75
     },
     {
       "barrio": "San Telmo",
       "bedrooms": 2,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 80,
+      "n": 76,
       "p25": 1437.53,
-      "p50": 1769.5,
-      "p75": 2780.25
+      "p50": 1785.5,
+      "p75": 2756.75
     },
     {
       "barrio": "San Telmo",
@@ -4850,10 +4870,10 @@
       "bedrooms": 3,
       "channel": "all",
       "furnished": "all",
-      "n": 34,
-      "p25": 1344.69,
-      "p50": 1867.5,
-      "p75": 3005.25
+      "n": 29,
+      "p25": 1342.74,
+      "p50": 1855.45,
+      "p75": 2815.07
     },
     {
       "barrio": "San Telmo",
@@ -5230,30 +5250,30 @@
       "bedrooms": 0,
       "channel": "all",
       "furnished": "all",
-      "n": 155,
-      "p25": 504.44,
-      "p50": 595.13,
-      "p75": 991.67
+      "n": 152,
+      "p25": 504.22,
+      "p50": 585.3,
+      "p75": 976.61
     },
     {
       "barrio": "Vicente López",
       "bedrooms": 0,
       "channel": "platform",
       "furnished": "all",
-      "n": 25,
-      "p25": 1267.0,
-      "p50": 1429.0,
-      "p75": 1709.0
+      "n": 23,
+      "p25": 1175.5,
+      "p50": 1340.0,
+      "p75": 1643.5
     },
     {
       "barrio": "Vicente López",
       "bedrooms": 0,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 25,
-      "p25": 1267.0,
-      "p50": 1429.0,
-      "p75": 1709.0
+      "n": 23,
+      "p25": 1175.5,
+      "p50": 1340.0,
+      "p75": 1643.5
     },
     {
       "barrio": "Vicente López",
@@ -5280,30 +5300,30 @@
       "bedrooms": 1,
       "channel": "all",
       "furnished": "all",
-      "n": 658,
-      "p25": 687.16,
-      "p50": 922.74,
-      "p75": 1511.16
+      "n": 641,
+      "p25": 685.95,
+      "p50": 912.45,
+      "p75": 1500.87
     },
     {
       "barrio": "Vicente López",
       "bedrooms": 1,
       "channel": "platform",
       "furnished": "all",
-      "n": 159,
-      "p25": 1139.0,
-      "p50": 1565.5,
-      "p75": 2283.5
+      "n": 147,
+      "p25": 1139.5,
+      "p50": 1616.0,
+      "p75": 2296.0
     },
     {
       "barrio": "Vicente López",
       "bedrooms": 1,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 159,
-      "p25": 1139.0,
-      "p50": 1565.5,
-      "p75": 2283.5
+      "n": 147,
+      "p25": 1139.5,
+      "p50": 1616.0,
+      "p75": 2296.0
     },
     {
       "barrio": "Vicente López",
@@ -5340,30 +5360,30 @@
       "bedrooms": 2,
       "channel": "all",
       "furnished": "all",
-      "n": 479,
-      "p25": 888.54,
-      "p50": 1175.57,
-      "p75": 1937.75
+      "n": 474,
+      "p25": 883.71,
+      "p50": 1173.06,
+      "p75": 1909.82
     },
     {
       "barrio": "Vicente López",
       "bedrooms": 2,
       "channel": "platform",
       "furnished": "all",
-      "n": 45,
-      "p25": 1851.5,
-      "p50": 2382.5,
-      "p75": 3090.67
+      "n": 41,
+      "p25": 1769.5,
+      "p50": 2283.5,
+      "p75": 2931.64
     },
     {
       "barrio": "Vicente López",
       "bedrooms": 2,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 45,
-      "p25": 1851.5,
-      "p50": 2382.5,
-      "p75": 3090.67
+      "n": 41,
+      "p25": 1769.5,
+      "p50": 2283.5,
+      "p75": 2931.64
     },
     {
       "barrio": "Vicente López",
@@ -5400,10 +5420,10 @@
       "bedrooms": 3,
       "channel": "all",
       "furnished": "all",
-      "n": 175,
-      "p25": 1404.5,
-      "p50": 2177.23,
-      "p75": 3767.42
+      "n": 174,
+      "p25": 1414.34,
+      "p50": 2179.33,
+      "p75": 3799.44
     },
     {
       "barrio": "Vicente López",
@@ -5480,30 +5500,30 @@
       "bedrooms": 0,
       "channel": "all",
       "furnished": "all",
-      "n": 567,
-      "p25": 631.94,
-      "p50": 792.49,
-      "p75": 1115.25
+      "n": 563,
+      "p25": 629.0,
+      "p50": 789.52,
+      "p75": 1119.0
     },
     {
       "barrio": "Villa Crespo",
       "bedrooms": 0,
       "channel": "platform",
       "furnished": "all",
-      "n": 180,
+      "n": 178,
       "p25": 1066.0,
-      "p50": 1242.0,
-      "p75": 1548.25
+      "p50": 1257.0,
+      "p75": 1582.0
     },
     {
       "barrio": "Villa Crespo",
       "bedrooms": 0,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 180,
+      "n": 178,
       "p25": 1066.0,
-      "p50": 1242.0,
-      "p75": 1548.25
+      "p50": 1257.0,
+      "p75": 1582.0
     },
     {
       "barrio": "Villa Crespo",
@@ -5540,30 +5560,30 @@
       "bedrooms": 1,
       "channel": "all",
       "furnished": "all",
-      "n": 913,
-      "p25": 740.46,
-      "p50": 1034.93,
-      "p75": 1421.0
+      "n": 876,
+      "p25": 738.7,
+      "p50": 1028.0,
+      "p75": 1406.0
     },
     {
       "barrio": "Villa Crespo",
       "bedrooms": 1,
       "channel": "platform",
       "furnished": "all",
-      "n": 518,
-      "p25": 943.0,
-      "p50": 1253.0,
-      "p75": 1731.88
+      "n": 475,
+      "p25": 958.0,
+      "p50": 1265.0,
+      "p75": 1706.89
     },
     {
       "barrio": "Villa Crespo",
       "bedrooms": 1,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 518,
-      "p25": 943.0,
-      "p50": 1253.0,
-      "p75": 1731.88
+      "n": 475,
+      "p25": 958.0,
+      "p50": 1265.0,
+      "p75": 1706.89
     },
     {
       "barrio": "Villa Crespo",
@@ -5600,30 +5620,30 @@
       "bedrooms": 2,
       "channel": "all",
       "furnished": "all",
-      "n": 260,
+      "n": 257,
       "p25": 998.45,
-      "p50": 1229.62,
-      "p75": 1841.58
+      "p50": 1220.16,
+      "p75": 1831.0
     },
     {
       "barrio": "Villa Crespo",
       "bedrooms": 2,
       "channel": "platform",
       "furnished": "all",
-      "n": 95,
-      "p25": 1573.5,
-      "p50": 2071.0,
-      "p75": 3222.5
+      "n": 91,
+      "p25": 1585.25,
+      "p50": 2104.0,
+      "p75": 3217.75
     },
     {
       "barrio": "Villa Crespo",
       "bedrooms": 2,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 95,
-      "p25": 1573.5,
-      "p50": 2071.0,
-      "p75": 3222.5
+      "n": 91,
+      "p25": 1585.25,
+      "p50": 2104.0,
+      "p75": 3217.75
     },
     {
       "barrio": "Villa Crespo",
@@ -5663,7 +5683,7 @@
       "n": 72,
       "p25": 1175.58,
       "p50": 1668.14,
-      "p75": 2300.0
+      "p75": 2300.25
     },
     {
       "barrio": "Villa Crespo",
@@ -5691,7 +5711,7 @@
       "channel": "all",
       "furnished": "all",
       "n": 21,
-      "p25": 2614.41,
+      "p25": 2611.41,
       "p50": 3916.0,
       "p75": 7228.52
     },
@@ -5701,9 +5721,9 @@
       "channel": "all",
       "furnished": "all",
       "n": 80,
-      "p25": 565.41,
+      "p25": 565.37,
       "p50": 628.93,
-      "p75": 743.42
+      "p75": 737.96
     },
     {
       "barrio": "Villa Ortúzar",
@@ -5730,30 +5750,30 @@
       "bedrooms": 1,
       "channel": "all",
       "furnished": "all",
-      "n": 116,
-      "p25": 709.37,
-      "p50": 893.87,
-      "p75": 1156.52
+      "n": 114,
+      "p25": 710.1,
+      "p50": 895.74,
+      "p75": 1177.27
     },
     {
       "barrio": "Villa Ortúzar",
       "bedrooms": 1,
       "channel": "platform",
       "furnished": "all",
-      "n": 47,
-      "p25": 751.32,
-      "p50": 1030.5,
-      "p75": 1451.75
+      "n": 45,
+      "p25": 750.75,
+      "p50": 1064.0,
+      "p75": 1488.75
     },
     {
       "barrio": "Villa Ortúzar",
       "bedrooms": 1,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 47,
-      "p25": 751.32,
-      "p50": 1030.5,
-      "p75": 1451.75
+      "n": 45,
+      "p25": 750.75,
+      "p50": 1064.0,
+      "p75": 1488.75
     },
     {
       "barrio": "Villa Ortúzar",
@@ -5810,30 +5830,30 @@
       "bedrooms": 0,
       "channel": "all",
       "furnished": "all",
-      "n": 466,
-      "p25": 561.73,
-      "p50": 626.87,
-      "p75": 757.63
+      "n": 464,
+      "p25": 561.27,
+      "p50": 625.86,
+      "p75": 756.74
     },
     {
       "barrio": "Villa Urquiza",
       "bedrooms": 0,
       "channel": "platform",
       "furnished": "all",
-      "n": 55,
-      "p25": 1035.0,
-      "p50": 1209.0,
-      "p75": 1466.0
+      "n": 52,
+      "p25": 1043.0,
+      "p50": 1237.0,
+      "p75": 1443.0
     },
     {
       "barrio": "Villa Urquiza",
       "bedrooms": 0,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 55,
-      "p25": 1035.0,
-      "p50": 1209.0,
-      "p75": 1466.0
+      "n": 52,
+      "p25": 1043.0,
+      "p50": 1237.0,
+      "p75": 1443.0
     },
     {
       "barrio": "Villa Urquiza",
@@ -5870,30 +5890,30 @@
       "bedrooms": 1,
       "channel": "all",
       "furnished": "all",
-      "n": 673,
-      "p25": 696.38,
-      "p50": 810.66,
-      "p75": 1153.26
+      "n": 666,
+      "p25": 696.35,
+      "p50": 808.42,
+      "p75": 1151.43
     },
     {
       "barrio": "Villa Urquiza",
       "bedrooms": 1,
       "channel": "platform",
       "furnished": "all",
-      "n": 162,
-      "p25": 1149.27,
-      "p50": 1396.0,
-      "p75": 1652.0
+      "n": 155,
+      "p25": 1150.2,
+      "p50": 1398.0,
+      "p75": 1647.25
     },
     {
       "barrio": "Villa Urquiza",
       "bedrooms": 1,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 162,
-      "p25": 1149.27,
-      "p50": 1396.0,
-      "p75": 1652.0
+      "n": 155,
+      "p25": 1150.2,
+      "p50": 1398.0,
+      "p75": 1647.25
     },
     {
       "barrio": "Villa Urquiza",
@@ -5931,29 +5951,29 @@
       "channel": "all",
       "furnished": "all",
       "n": 243,
-      "p25": 952.22,
-      "p50": 1188.5,
-      "p75": 1502.79
+      "p25": 949.08,
+      "p50": 1187.92,
+      "p75": 1497.44
     },
     {
       "barrio": "Villa Urquiza",
       "bedrooms": 2,
       "channel": "platform",
       "furnished": "all",
-      "n": 24,
-      "p25": 1620.0,
+      "n": 22,
+      "p25": 1634.0,
       "p50": 2123.0,
-      "p75": 2697.0
+      "p75": 2687.0
     },
     {
       "barrio": "Villa Urquiza",
       "bedrooms": 2,
       "channel": "platform",
       "furnished": "furnished",
-      "n": 24,
-      "p25": 1620.0,
+      "n": 22,
+      "p25": 1634.0,
       "p50": 2123.0,
-      "p75": 2697.0
+      "p75": 2687.0
     },
     {
       "barrio": "Villa Urquiza",
