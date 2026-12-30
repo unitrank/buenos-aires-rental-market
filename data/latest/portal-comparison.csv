@@ -1,3 +1,3 @@
 city,as_of,servable,servable_non_airbnb,largest_source,largest_source_units,largest_source_share_pct,not_on_largest_source_pct,largest_rental_portal,largest_rental_portal_share_pct,not_on_largest_rental_portal_pct,collapsed_copies,duplicate_share_pct,expensas_coverage_pct
-buenos-aires,2026-12-29,43973,22624,airbnb,21349,48.60,51.40,zonaprop,56.70,43.30,9451,17.70,46.00
-warsaw,2026-12-29,5902,5902,otodom,5902,100.00,0.00,otodom,100.00,0.00,35,0.60,91.80
+buenos-aires,2026-12-30,47864,23579,airbnb,24285,50.70,49.30,zonaprop,56.80,43.20,9631,16.80,43.90
+warsaw,2026-12-30,6140,6140,otodom,6140,100.00,0.00,otodom,100.00,0.00,35,0.60,92.00
