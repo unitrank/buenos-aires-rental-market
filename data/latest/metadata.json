@@ -10,23 +10,55 @@
   "wikidata": "https://www.wikidata.org/wiki/Q138792840",
   "contact": "hello@unitrank.com",
   "citeAs": "Unitrank (December 2026). Buenos Aires rental market data. Retrieved from https://unitrank.com/en/data. Licensed CC BY 4.0.",
-  "generatedAt": "2026-12-30T05:00:47.021558+00:00",
+  "generatedAt": "2026-12-31T05:00:49.994514+00:00",
   "updateCadence": "daily",
   "temporalCoverage": "2026-12",
-  "methodologyVersion": "64dbaeb7606f",
+  "methodologyVersion": "fe99cd7b216e",
   "city": "Buenos Aires",
   "country": "Argentina",
   "sources": [
     "Airbnb",
     "Argenprop",
-    "Zonaprop",
-    "MercadoLibre"
+    "Zonaprop"
   ],
   "currency": "USD",
   "counts": {
-    "rankedListings": 57495,
-    "barriosCovered": 23
+    "rankedListings": 48859,
+    "barriosCovered": 26
   },
+  "methodChanges": [
+    {
+      "date": "2026-12-30",
+      "files": [
+        "savings-by-stay.csv",
+        "savings-summary.csv",
+        "by-barrio.csv",
+        "cost-breakdown.csv"
+      ],
+      "change": "Each flat counts once, and only ads that passed our checks. Before, repeated ads counted too, and so did MercadoLibre's, which we have not read since September 2026 and never compared with the other portals'.",
+      "effect": "City, one bedroom, furnished direct against Airbnb: 23% less at 6 months instead of 18%, 29% at 12 months instead of 24%. By neighborhood the middle change is 0% for Airbnb, -2.9% for furnished temporary rentals and -1.4% for unfurnished leases."
+    },
+    {
+      "date": "2026-12-30",
+      "files": [
+        "savings-by-stay.csv",
+        "savings-summary.csv",
+        "by-barrio.csv",
+        "uaci.csv"
+      ],
+      "change": "A room in a shared home no longer counts as a one-bedroom flat; Airbnb calls both '1 bedroom'. In uaci.csv private rooms have their own channel, private_room, and the channels platform and all hold whole homes only.",
+      "effect": "Measured on one day, both ways: Airbnb, one bedroom, $1,460 instead of $1,380 for the city, and a middle change of +6.5% by neighborhood; studios +0.8%; two bedrooms or more, no change. Furnished direct against Airbnb, one bedroom: 27% less at 6 months instead of 23%, 32% at 12 months instead of 29%."
+    },
+    {
+      "date": "2026-12-30",
+      "files": [
+        "by-barrio.csv",
+        "uaci.csv"
+      ],
+      "change": "Vicente López is the town of that name. Before, it had the outline of the whole district: about half of the flats of Olivos and La Lucila counted in it, and so did most of Florida, Munro and Villa Martelli, which now have rows of their own.",
+      "effect": "Measured on one day, both ways: one bedroom from owners and agencies, $813 instead of $762 in Vicente López and $823 instead of $819 in Olivos. Some 100 flats of the three towns that did not count before are in the city's figures now, among 58,000."
+    }
+  ],
   "methodologyNotes": {
     "priceTrimming": "Bottom 10% and top 20% of prices removed on the pooled distribution before aggregation.",
     "minPriceFilterUsd": 200,
@@ -40,7 +72,7 @@
     ],
     "allInExcludes": [
       "Move-in cleaning (one-time)",
-      "Stamp tax (sellado, one-time, approximately 0.5% of contract)",
+      "Stamp tax (sellado): none on housing leases in the city, up to 0.5% of the contract in the province",
       "Deposit (refundable)"
     ]
   }
