@@ -9,10 +9,10 @@
   "methodologyUrl": "https://unitrank.com/en/methodology",
   "wikidata": "https://www.wikidata.org/wiki/Q138792840",
   "contact": "hello@unitrank.com",
-  "citeAs": "Unitrank (December 2026). Buenos Aires rental market data. Retrieved from https://unitrank.com/en/data. Licensed CC BY 4.0.",
-  "generatedAt": "2026-12-31T05:00:49.994514+00:00",
+  "citeAs": "Unitrank (January 2027). Buenos Aires rental market data. Retrieved from https://unitrank.com/en/data. Licensed CC BY 4.0.",
+  "generatedAt": "2027-01-01T05:01:02.029859+00:00",
   "updateCadence": "daily",
-  "temporalCoverage": "2026-12",
+  "temporalCoverage": "2027-01",
   "methodologyVersion": "fe99cd7b216e",
   "city": "Buenos Aires",
   "country": "Argentina",
@@ -23,7 +23,7 @@
   ],
   "currency": "USD",
   "counts": {
-    "rankedListings": 48859,
+    "rankedListings": 48944,
     "barriosCovered": 26
   },
   "methodChanges": [
