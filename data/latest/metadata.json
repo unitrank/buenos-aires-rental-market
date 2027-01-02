@@ -10,7 +10,7 @@
   "wikidata": "https://www.wikidata.org/wiki/Q138792840",
   "contact": "hello@unitrank.com",
   "citeAs": "Unitrank (January 2027). Buenos Aires rental market data. Retrieved from https://unitrank.com/en/data. Licensed CC BY 4.0.",
-  "generatedAt": "2027-01-01T05:01:02.029859+00:00",
+  "generatedAt": "2027-01-02T05:00:43.138307+00:00",
   "updateCadence": "daily",
   "temporalCoverage": "2027-01",
   "methodologyVersion": "fe99cd7b216e",
@@ -19,11 +19,12 @@
   "sources": [
     "Airbnb",
     "Argenprop",
-    "Zonaprop"
+    "Zonaprop",
+    "MercadoLibre"
   ],
   "currency": "USD",
   "counts": {
-    "rankedListings": 48944,
+    "rankedListings": 45973,
     "barriosCovered": 26
   },
   "methodChanges": [
