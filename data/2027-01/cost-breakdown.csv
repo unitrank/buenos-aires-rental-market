@@ -1,0 +1,10 @@
+category,bedrooms,sample_size,rent_plus_expensas_median_usd,expensas_median_usd,utilities_median_usd,guarantee_mean_when_charged_usd,listings_with_guarantee_pct,broker_fee_mean_when_charged_usd,listings_with_broker_fee_pct,all_in_median_usd,utils_pct,guarantee_pct,broker_pct
+long furnished,1,866,850.0,122.0,92.0,79.0,97.0,70.0,3.0,1023.0,9.0,7.8,6.9
+long unfurnished,1,3196,602.0,111.0,73.0,48.0,92.0,25.0,2.0,701.0,10.5,6.8,3.5
+temp furnished,1,750,805.0,99.0,90.0,,0.0,140.0,91.0,1028.0,8.8,,13.6
+long furnished,2,478,1383.0,188.0,99.0,130.0,95.0,158.0,2.0,1642.0,6.0,7.9,9.6
+long unfurnished,2,1790,976.0,175.0,93.0,82.0,92.0,43.0,3.0,1118.0,8.3,7.3,3.8
+temp furnished,2,329,1200.0,150.0,96.0,,0.0,200.0,90.0,1498.0,6.4,,13.4
+long furnished,3,228,2332.0,350.0,111.0,222.0,95.0,273.0,3.0,2858.0,3.9,7.8,9.5
+long unfurnished,3,762,1618.0,300.0,104.0,160.0,95.0,66.0,3.0,1899.0,5.5,8.4,3.5
+temp furnished,3,102,1800.0,202.0,102.0,,0.0,326.0,92.0,2123.0,4.8,,15.4
